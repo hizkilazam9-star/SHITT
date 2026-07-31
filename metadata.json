@@ -1,0 +1,6 @@
+{
+  "name": "Manajemen Keuangan Keluarga Google Sheets",
+  "description": "Aplikasi manajemen keuangan keluarga terintegrasi dengan Google Sheets & Apps Script. Dilengkapi Dashboard interaktif, pelacak pemasukan & pengeluaran, simulasi tabungan, kelola hutang, dan generator Google Sheets otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
